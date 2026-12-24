@@ -1,0 +1,240 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0">
+  <title>Feliz Navidad, Nicoll</title>
+  <link rel="stylesheet" href="style.css">
+  <link href="https://fonts.googleapis.com/css2?family=Great+Vibes&family=Poppins:wght@300;400;600&display=swap" rel="stylesheet">
+</head>
+<body>
+  <canvas id="canvas-nieve" aria-hidden="true"></canvas>
+
+  <button id="btn-musica" class="btn-musica" aria-label="Música">🔇</button>
+  <audio id="musica" loop preload="metadata">
+    <source src="DEKKO%20-%20BFF%20%28Official%20Video%29.mp3" type="audio/mpeg">
+  </audio>
+
+  <header id="inicio" class="hero">
+    <img src="img/muerdago.png" alt="" class="deco-muerdago" aria-hidden="true">
+    <img src="img/arbol.png" alt="" class="deco-arbol" aria-hidden="true">
+
+    <div class="hero-content">
+      <span class="badge">Navidad 2026</span>
+      <h1>Feliz Navidad, Nicoll</h1>
+      <p>Gracias por ser mi persona favorita y compartir tu vida conmigo.</p>
+      <p>08/12/2023 a 24/12/2026</p>
+
+      <div class="contador-hero">
+        <span id="stat-dias" class="contador-numero">1112</span>
+        <p class="contador-texto">días compartiendo nuestras vidas, riendo y construyendo algo real.</p>
+      </div>
+
+      <a href="#recuerdos" class="btn">Desliza para ver ↓</a>
+    </div>
+  </header>
+
+  <section id="recuerdos" class="section">
+    <h2>Nuestros momentos</h2>
+    <p class="hint">Desliza hacia los lados o toca una foto para verla grande 👉</p>
+    <div class="carrusel" id="galeria-fotos">
+      <div class="polaroid">
+        <img src="img/WhatsApp Image 2026-12-23 at 20.03.19.jpeg" alt="Recuerdo 1" loading="lazy">
+        <h3>1. Una de nuestras primeras fotos juntos.</h3>
+        <p>Cuando apenas nos estábamos conociendo y descubriendo quiénes éramos, sin imaginar todo lo que vendría después. La amistad que construiríamos, las salidas, las risas y todas esas experiencias que terminarían convirtiéndose en recuerdos inolvidables. Qué bonito es mirar atrás y darse cuenta de todo lo que hemos vivido desde aquel entonces.</p>
+      </div>
+
+      <div class="polaroid">
+        <img src="img/WhatsApp Image 2026-12-23 at 20.03.19 (1).jpeg" alt="Recuerdo 2" loading="lazy">
+        <h3>2. Primera videollamada. "Abre la foto".</h3>
+        <p>Nuestra primera videollamada, esas conversaciones interminables en las que me hacías tan feliz y lograbas alegrarme las noches. Las risas, las charlas y aquellas veces en las que terminábamos quedándonos dormidos mientras hablábamos. Sin darte cuenta, desde el primer momento me brindaste una sensación de paz y tranquilidad que siempre voy a recordar con mucho cariño.</p>
+      </div>
+
+      <div class="polaroid">
+        <img src="img/WhatsApp Image 2026-12-23 at 20.03.19 (2).jpeg" alt="Recuerdo 3" loading="lazy">
+        <h3>3. Primeros abrazos.</h3>
+        <p>¿Cómo olvidar aquellos primeros abrazos que nos dimos? Cuando incluso me enseñaste a abrazar, jajaja. Me enseñaste a querer sin miedos ni barreras, a dejarme llevar por lo que sentía y a abrir mi corazón sin temor. Me diste la confianza para soltarme, demostrar cariño y experimentar lo bonito que es sentir un amor recíproco. Son de esos pequeños momentos que terminan significando muchísimo.</p>
+      </div>
+
+      <div class="polaroid">
+        <img src="img/WhatsApp Image 2026-12-23 at 20.03.20.jpeg" alt="Recuerdo 4" loading="lazy">
+        <h3>4. Primeras tomadas juntos.</h3>
+        <p>JAJAJA, esta foto me causa mucha gracia, pero también tiene un valor muy especial. Recuerdo ese día como si hubiera sido ayer: tomamos, reímos y simplemente disfrutamos de ser nosotros mismos, compartiendo nuestras estupideces, chistes malos y ocurrencias. Jugamos, nos abrazamos y vivimos momentos que, aunque parecían simples, terminaron convirtiéndose en recuerdos muy especiales. Porque son precisamente esos pequeños momentos los que hacen que esta amistad sea tan grande y bonita.</p>
+      </div>
+
+      <div class="polaroid">
+        <img src="img/WhatsApp Image 2026-12-23 at 20.03.20 (1).jpeg" alt="Recuerdo 5" loading="lazy">
+        <h3>5. Los días de parque.</h3>
+        <p>¿Cómo olvidar esos días de parque en los que salíamos a desconectarnos un poco de todo, disfrutar de la naturaleza y simplemente hablar de nuestras vidas? Esos momentos en los que nuestras conversaciones fluían de manera tan bonita, pero en los que también los silencios tenían su encanto, transmitiéndonos una tranquilidad capaz de aliviar todo el estrés de la semana. Eran momentos sencillos, pero que siempre me hacían sentir que no necesitábamos nada más que nuestra compañía.</p>
+      </div>
+
+      <div class="polaroid">
+        <img src="img/WhatsApp Image 2026-12-23 at 20.03.20 (2).jpeg" alt="Recuerdo 6" loading="lazy">
+        <h3>6. Sibaté.</h3>
+        <p>Una de nuestras primeras salidas a un lugar diferente, que hoy me trae recuerdos muy bonitos. Recuerdo cómo ibas aprendiendo a conducir, mientras escuchábamos música y hablábamos de nuestras cosas. Aunque ese día no tuvimos la mejor compañía, supimos disfrutarlo a nuestra manera, reírnos y crear recuerdos que hoy guardo con mucho cariño. Porque al final, lo importante era compartir esos momentos juntos.</p>
+      </div>
+
+      <div class="polaroid">
+        <img src="img/WhatsApp Image 2026-12-23 at 20.03.20 (3).jpeg" alt="Recuerdo 7" loading="lazy">
+        <h3>7. Sibaté.</h3>
+        <p>Nuevamente Sibaté, y esta vez con una mención honorífica porque, JAJAJA, hay que admitir que nos veíamos muy lindos juntos. Pero más allá de la foto, quiero aprovechar este recuerdo para confesarte algo que quizás nunca te dije de esta manera: durante ese tiempo llegué a sentir algo muy especial por ti. Experimenté un cariño, una ilusión y un amor tan bonito que, por momentos, sentía que eras la única mujer en la que podía fijarme y a la que quería entregarle todo lo que llevaba dentro.</p>
+        <p>Y aunque las cosas no se dieron de la manera que quizás alguna vez imaginé, no me arrepiento de haber sentido todo aquello. Al contrario, agradezco haber podido experimentar un sentimiento tan sincero contigo. Disfruté cada instante, cada mirada, cada abrazo y cada pequeña muestra de cariño que hizo parte de esa etapa.</p>
+        <p>Independientemente de cómo terminaron las cosas, fuiste alguien que despertó sentimientos muy bonitos en mí. Contigo viví por primera vez la experiencia de sentir algo así por alguien y, por primera vez, me permití dejarme llevar por lo que sentía, sin miedo a demostrarlo ni a descubrir hasta dónde podía llegar ese sentimiento. Fue una experiencia nueva para mí, llena de ilusión, cariño y momentos que disfruté sinceramente. Por eso, siempre voy a guardar con muchísimo cariño todo lo que llegué a sentir por ti y los recuerdos que construimos juntos.</p>
+      </div>
+
+      <div class="polaroid">
+        <img src="img/WhatsApp Image 2026-12-23 at 20.03.20 (4).jpeg" alt="Recuerdo 8" loading="lazy">
+        <h3>8. El centro.</h3>
+        <p>Un día lleno de absolutamente todo: risas, chistes, cansancio, estupideces y un montón de momentos que hicieron de esta salida algo inolvidable. Ese día tuvimos la oportunidad de conocernos aún más y vivir muchas experiencias juntos, desde perdernos en TransMilenio hasta comprar aquel aguardiente tan raro que terminamos tomando, JAJAJA.</p>
+        <p>También recuerdo con mucho cariño todas esas conversaciones sobre el futuro, los planes que imaginábamos, las veces que hablamos de estudiar juntos y esas ganas inmensas que teníamos de salir al mundo, conocer lugares nuevos, vivir experiencias diferentes y simplemente VIVIRRRR. Fue uno de esos días en los que el tiempo parecía no importar, porque lo único que queríamos era disfrutar, descubrir y seguir creando recuerdos. Sin duda, una de esas aventuras que siempre voy a recordar con una sonrisa.</p>
+      </div>
+
+      <div class="polaroid">
+        <img src="img/WhatsApp Image 2026-12-23 at 20.03.20 (5).jpeg" alt="Recuerdo 9" loading="lazy">
+        <h3>9. Mi cumpleaños.</h3>
+        <p>Ese día cumplí 19 años y fue el primer cumpleaños en el que tuve la dicha de compartir contigo. Me hiciste sentir que los cumpleaños podían ser realmente especiales, llenándome de alegría y regalándome momentos que hicieron de ese día algo inolvidable. Quizás no te imaginas lo mucho que significó para mí tenerte a mi lado y lo feliz que me hiciste. Te agradezco de corazón por haber formado parte de ese momento, porque, sin duda, ha sido uno de los cumpleaños más bonitos que he vivido, y gran parte de esa felicidad fue gracias a ti. Es un recuerdo que siempre voy a llevar conmigo con muchísimo cariño.</p>
+      </div>
+
+      <div class="polaroid">
+        <img src="img/WhatsApp Image 2026-12-23 at 20.03.20 (6).jpeg" alt="Recuerdo 10" loading="lazy">
+        <h3>10. Centro Mayor.</h3>
+        <p>Centro Mayor, un centro comercial con muchísima historia detrás. Desde pequeñas peleas hasta abrazos, desde terminar tirados en el piso del centro comercial diciendo cualquier estupidez hasta simplemente descansar porque, al parecer, te cansas con apenas tres pasos, JAJAJAJA.</p>
+        <p>Pero, sin duda, uno de los momentos más memorables de ese día fue cuando nació Angello en nuestras vidas, nuestro querido "hijo", JAJAJA. Quién diría que terminaría siendo abandonado por culpa de nuestras peleas y guardado en algún cajón como si nunca hubiera existido. JAJAJAJA.</p>
+        <p>Son ese tipo de recuerdos tan absurdos, espontáneos y únicos los que hacen que nuestra historia sea tan especial. Porque, más allá del lugar, lo bonito siempre fueron las cosas que vivimos, las risas que compartimos y todas esas pequeñas locuras que, hasta el día de hoy, me sacan una sonrisa cuando las recuerdo.</p>
+      </div>
+
+      <div class="polaroid">
+        <img src="img/WhatsApp Image 2026-12-23 at 20.03.21.jpeg" alt="Recuerdo 11" loading="lazy">
+        <h3>11. Una de las muchas fotos que nos tomamos.</h3>
+        <p>Esta es una de mis fotos favoritas, porque siento que los dos nos vemos muy lindos y transmitimos algo muy bonito. Me gusta mucho cómo salimos, pero sobre todo lo que me recuerda: esos momentos en los que disfrutábamos de estar juntos, compartir sonrisas y guardar pequeños pedacitos de nuestra historia. Es una de esas fotos que podría mirar muchas veces sin cansarme, porque más allá de lo bien que nos vemos, me recuerda lo bonito que fue coincidir contigo y todos los momentos especiales que llegamos a compartir.</p>
+      </div>
+
+      <div class="polaroid">
+        <img src="img/WhatsApp Image 2026-12-23 at 20.03.21 (1).jpeg" alt="Recuerdo 12" loading="lazy">
+        <h3>12. Tu primer cumpleaños juntos, tus 20tessss.</h3>
+        <p>Uno de los días que guardo con muchísimo cariño, porque tuve la oportunidad de acompañarte en un día tan especial como lo fue tu cumpleaños número 20. Me hacía mucha ilusión poder celebrar tu vida, verte sonreír y recordarte lo increíble y especial que eres. Quería que ese día estuviera lleno de detalles, cariño y momentos bonitos que pudieras recordar con una sonrisa.</p>
+        <p>Recuerdo la emoción de preparar todo, las flores y, sobre todo, las ganas que tenía de hacerte sentir lo importante que eras para mí. Quizás para algunos solo fue un cumpleaños más, pero para mí significó muchísimo poder compartirlo contigo y formar parte de una fecha tan especial en tu vida. Si algo tenía claro, era que quería verte feliz y hacerte sentir lo mucho que te quería. Sin duda, fue un privilegio poder celebrar tus 20 añitos a tu lado y regalarte un pedacito de todo el cariño que llevaba en mi corazón.</p>
+      </div>
+
+      <div class="polaroid">
+        <img src="img/WhatsApp Image 2026-12-23 at 20.03.21 (2).jpeg" alt="Recuerdo 13" loading="lazy">
+        <h3>13. Nuestro primer Halloween.</h3>
+        <p>JAJAJA, nuestro primer Halloween juntos, una noche que definitivamente tuvo de todo. Fue todo un parche verte en tu faceta borracha y rebelde, haciendo de las tuyas y regalándonos momentos bastante graciosos. Y cómo olvidar cuando terminaste besándote con mi amigo, JAJAJAJA, una anécdota que seguramente nunca voy a dejar de recordar y molestar. Más allá de las ocurrencias de esa noche, me gusta recordar que seguimos compartiendo nuevas experiencias, riéndonos de cualquier estupidez y creando historias que con el tiempo se convierten en recuerdos únicos. Sin duda, una noche bastante peculiar que merece estar en este álbum.</p>
+      </div>
+
+      <div class="polaroid">
+        <img src="img/WhatsApp Image 2026-12-23 at 20.03.21 (3).jpeg" alt="Recuerdo 14" loading="lazy">
+        <h3>14. Día de velitas.</h3>
+        <p>Nuestro 7 de diciembre, una noche para compartir, disfrutar y seguir construyendo recuerdos juntos. Recuerdo lo bonito que fue pasar esta fecha contigo, encender velitas, compartir un ratito de tranquilidad y disfrutar de nuestra compañía. Entre conversaciones, sonrisas y hasta la compañía de nuestro peludito, vivimos otro de esos momentos sencillos que terminan significando muchísimo. Me gusta esta foto porque transmite esa tranquilidad y felicidad de simplemente estar juntos, sin necesitar nada extraordinario. Son recuerdos que me hacen pensar en lo bonito que fue compartir tantas fechas especiales a tu lado.</p>
+      </div>
+
+      <div class="polaroid">
+        <img src="img/WhatsApp Image 2026-12-23 at 20.03.21 (4).jpeg" alt="Recuerdo 15" loading="lazy">
+        <h3>15. Nacional campeón. 💚</h3>
+        <p>Una noche que difícilmente voy a olvidar: celebrando la victoria de mi equipo y compartiendo contigo una de las pasiones que más llevo en el corazón, aunque a ti no te gustara tanto, JAJAJA. Me hizo mucha ilusión tenerte a mi lado en un momento que significaba tanto para mí, compartir mi emoción, mis gritos y esa felicidad de ver campeón a Nacional. Quizás para ti no era el acontecimiento del siglo, pero para mí fue muy bonito poder incluirte en algo que amo tanto. Y es que, al final, también se trata de eso: compartir nuestras pasiones, acompañarnos en lo que nos hace felices y disfrutar juntos incluso de aquellas cosas que no necesariamente nos gustan por igual. ¡NACIONAL CAMPEÓN Y TÚ A MI LADO! 💚</p>
+      </div>
+
+      <div class="polaroid">
+        <img src="img/WhatsApp Image 2026-12-23 at 20.03.21 (5).jpeg" alt="Recuerdo 16" loading="lazy">
+        <h3>16. Otra de nuestras foticos.</h3>
+        <p>JAJAJA, hay que admitir que en esta foto nos vemos bastante lindos, hasta parecemos personas serias y todo, qué peligro. Me gusta porque salimos muy bien los dos, aunque seguramente detrás de esa foto había alguna estupidez, una recocha o algún comentario fuera de lugar, como siempre. Éramos expertos en convertir cualquier salida en un montón de risas, burlas y ocurrencias. Definitivamente, otra fotico para el recuerdo y para seguir alimentando nuestro catálogo de fotos donde inexplicablemente salimos bien. JAJAJA.</p>
+      </div>
+
+      <div class="polaroid">
+        <img src="img/WhatsApp Image 2026-12-23 at 20.03.21 (6).jpeg" alt="Recuerdo 17" loading="lazy">
+        <h3>17. Nuestro primer piercing.</h3>
+        <p>JAJAJA, una nueva aventura que nos animamos a vivir juntos. Nuestro primer piercing y, especialmente, tu primera experiencia haciéndote uno. Recuerdo esa emoción de acompañarnos en esta pequeña locura, tomar la decisión y salir con un nuevo accesorio que llevaríamos con nosotros. Otra de esas experiencias en las que nos atrevíamos a hacer cosas diferentes, nos acompañábamos y terminábamos sumando una anécdota más a nuestra colección. Quién diría que hasta para perforarnos íbamos a terminar haciendo planes juntos, JAJAJAJA.</p>
+      </div>
+
+      <div class="polaroid">
+        <img src="img/WhatsApp Image 2026-12-23 at 20.03.22.jpeg" alt="Recuerdo 18" loading="lazy">
+        <h3>18. Nuestra nueva adquisición.</h3>
+        <p>JAJAJA, porque una sola perforación no era suficiente para nosotros. Otra fotico de nuestra etapa de los piercings, en la que seguimos sumando accesorios, ocurrencias y nuevas experiencias. Me da risa pensar en cómo terminábamos acompañándonos hasta en estas pequeñas locuras. Y bueno, aquí estamos, presumiendo nuestros piercings como si fuéramos expertos en moda alternativa, JAJAJAJA. Otra pequeña anécdota para nuestro álbum de aventuras.</p>
+      </div>
+    </div>
+  </section>
+
+  <section id="videos" class="section">
+    <h2>Nuestros videos</h2>
+    <p class="hint">Desliza para ver cada video ▶️</p>
+    <div class="carrusel">
+      <div class="video-card">
+        <video src="video/WhatsApp Video 2026-12-23 at 19.55.28.mp4" controls loop playsinline preload="metadata"></video>
+        <p>Video 1</p>
+      </div>
+      <div class="video-card">
+        <video src="video/WhatsApp Video 2026-12-23 at 19.56.31.mp4" controls loop playsinline preload="metadata"></video>
+        <p>Video 2</p>
+      </div>
+      <div class="video-card">
+        <video src="video/WhatsApp Video 2026-12-23 at 20.02.37.mp4" controls loop playsinline preload="metadata"></video>
+        <p>Video 3</p>
+      </div>
+      <div class="video-card">
+        <video controls loop playsinline preload="metadata">
+          <source src="video/WhatsApp Video 2026-12-23 at 21.17.00.mp4" type="video/mp4">
+          Tu navegador no pudo reproducir este video.
+        </video>
+        <p>Video 4</p>
+      </div>
+    </div>
+  </section>
+
+  <section class="section">
+    <h2>Cosas que amo de ti</h2>
+    <p class="hint">Toca cada tarjeta para abrirla ✨</p>
+    <div class="razones">
+      <details class="razon-card">
+        <summary>1. Tu amistad incondicional</summary>
+        <p>Si hay algo que siempre voy a agradecerte es la manera en la que has estado para mí, incluso en mis peores momentos. Has sido esa persona que, a pesar de mis errores, mis equivocaciones y las dificultades que hemos atravesado, ha sabido darme oportunidades, perdonarme y demostrarme que nuestra amistad vale mucho más que cualquier problema. Has estado ahí cuando más te he necesitado, incluso en momentos en los que tú también tenías tus propias batallas, preocupaciones y problemas que resolver, y aun así encontrabas la manera de brindarme tu apoyo.</p>
+        <p>No siempre he sabido valorar todo lo que has hecho por mí, y sé que en ocasiones tampoco he sido la persona que merecías tener a tu lado. Por eso, quiero agradecerte por tu paciencia, por tu comprensión, por no soltarme cuando las cosas se complicaban y por demostrarme tantas veces el verdadero significado de una amistad incondicional. Nunca voy a olvidar las veces que me escuchaste, me acompañaste, me tendiste la mano y estuviste presente cuando más lo necesitaba. Gracias por ser ese lugar seguro al que muchas veces pude acudir, incluso cuando tú también necesitabas uno. Valoro muchísimo tenerte en mi vida y espero que nunca dudes de lo importante que ha sido tu amistad para mí.</p>
+      </details>
+
+      <details class="razon-card">
+        <summary>2. Nuestros planes</summary>
+        <p>Si hay algo que valoro muchísimo es cada uno de esos planes que compartimos, desde salir a tomar un café, caminar, conocer algún lugar nuevo o simplemente hacer cualquier cosa con tal de pasar tiempo juntos. He aprendido que no necesitamos tener un plan extraordinario para disfrutar; muchas veces basta con tu compañía, una buena conversación y cualquier excusa para salir de la rutina. Son esos pequeños espacios los que hacen que disfrute tanto compartir mi tiempo contigo.</p>
+        <p>Y, por supuesto, no podemos dejar de lado todos esos planes que hemos imaginado para nuestro futuro, JAJAJA. Desde nuestra famosa idea de casarnos a los 30, montar nuestro propio café bar, hasta vivir juntos como roommies, compartir un techo, nuestras rutinas, las responsabilidades, las compras del mercado y seguramente un montón de estupideces todos los días. Me causa mucha gracia pensar en todas esas cosas que hemos hablado, pero al mismo tiempo me parece muy bonito que tengamos tantos sueños y proyectos que nos emocionen.</p>
+        <p>No sé cuántos de esos planes terminaremos cumpliendo ni qué caminos nos tenga preparados la vida, pero sí sé que me hace mucha ilusión imaginar todas esas experiencias que todavía nos faltan por vivir. Ojalá nunca perdamos esas ganas de hacer planes, tomarnos un cafecito por cualquier motivo y de seguir construyendo historias juntos. Porque, al final, más que los lugares o las actividades, lo que realmente valoro es tener la oportunidad de seguir compartiendo pedacitos de nuestras vidas.</p>
+      </details>
+
+      <details class="razon-card">
+        <summary>3. Regalos</summary>
+        <p>Una promesa y un tatuaje pendiente. Este apartado viene con un regalo bastante especial: ¡un tatuaje, todo pago! JAJAJA. Pero más allá de ese pequeño obsequio, quiero que también represente una promesa de mi parte: esforzarme por ser un mejor amigo para ti, estar más presente y acompañarte en todos esos planes que tanto te emocionan. No quiero que tengas que dejar de hacer cosas que te gustaría vivir conmigo por no sentirte acompañada o porque pienses que no voy a estar. Quiero que puedas contar conmigo, que me invites a tus aventuras y que sepas que voy a hacer lo posible por compartirlas contigo. También quiero aprender a demostrarte más, con acciones y no solamente con palabras, lo mucho que valoro tu amistad. Sé que no soy un amigo perfecto y que todavía tengo muchas cosas por mejorar, pero quiero que esta sea una oportunidad para demostrarte que también estoy dispuesto a poner de mi parte y cuidar esta amistad tan bonita que hemos construido. Así que tenemos un tatuaje pendiente y muchas experiencias por vivir. JAJAJA.</p>
+      </details>
+    </div>
+  </section>
+
+  <section class="section">
+    <h2>Una carta para ti</h2>
+    <button id="btn-carta" class="btn btn-full">Abrir carta 🎄</button>
+    <div id="carta-contenido" class="carta oculta">
+      <p>Mi amor,</p>
+      <p>Para ti, en esta Navidad y en este nuevo año.</p>
+      <p>Quiero aprovechar estas fechas para dedicarte unas palabras y recordarte lo agradecido que estoy por haberte encontrado en mi camino. Si miro hacia atrás y pienso en todo lo que hemos vivido, me doy cuenta de que hemos construido una historia llena de momentos, aventuras, risas, conversaciones interminables, planes espontáneos y hasta algunas locuras que seguramente seguiremos recordando durante mucho tiempo.</p>
+      <p>Desde aquellas primeras salidas, nuestras videollamadas, los días de parque, Sibaté, nuestras visitas al centro, los cumpleaños, Halloween, las velitas y todas esas fotografías que hoy guardan pequeños pedacitos de nuestra historia, cada recuerdo tiene algo especial. Incluso las cosas más simples, como salir a tomar un café, caminar o sentarnos a hablar de cualquier estupidez, han terminado teniendo un valor enorme para mí. Y es que he aprendido que no necesitamos hacer algo extraordinario para pasarla bien; muchas veces basta con compartir un rato contigo.</p>
+      <p>Pero también quiero agradecerte por algo que va mucho más allá de los buenos momentos: tu amistad incondicional. Gracias por haber estado conmigo en mis días difíciles, por escucharme, por acompañarme cuando más lo necesitaba y por darme oportunidades incluso después de haber cometido errores. Sé que muchas veces tú también has tenido tus propias preocupaciones, dificultades y batallas, y aun así has encontrado la manera de estar para mí. No quiero que olvides que valoro muchísimo eso, porque no es algo que dé por sentado. También reconozco que tengo cosas por mejorar como amigo y quiero esforzarme por ser alguien que te acompañe de la misma manera en que tú lo has hecho conmigo.</p>
+      <p>Deseo de todo corazón que esta Navidad esté llena de tranquilidad, amor, felicidad y momentos bonitos junto a las personas que quieres. Espero que puedas descansar, disfrutar y recibir todo ese cariño que mereces. Que nunca te falten motivos para sonreír y que puedas sentirte orgullosa de la persona en la que te estás convirtiendo.</p>
+      <p>Y para este nuevo año, deseo que se te cumplan muchísimas cosas. Que alcances tus metas personales, que tengas nuevas oportunidades, que conozcas lugares increíbles, que vivas experiencias que te hagan crecer y que nunca pierdas esas ganas de descubrir el mundo. Pero, sobre todo, deseo que todos esos sueños profesionales que tienes se hagan realidad. Sé que el camino de la medicina no siempre será sencillo, que habrá días de cansancio, sacrificios, dudas y momentos en los que todo parezca demasiado difícil, pero espero que nunca olvides por qué comenzaste. Deseo que tengas la disciplina, la fortaleza y la pasión para seguir adelante, que cada semestre, cada aprendizaje y cada esfuerzo te acerquen a convertirte en esa gran profesional de la salud que quieres ser. Ojalá algún día pueda verte cumplir todos esos objetivos y sentirme orgulloso de decir que tuve la oportunidad de acompañarte durante una parte de ese camino.</p>
+      <p>También espero que no dejemos de lado todos esos planes que alguna vez hemos imaginado, JAJAJA. Nuestro famoso matrimonio a los 30, el café bar que supuestamente vamos a montar, vivir juntos como roommies, compartir las responsabilidades, las compras del mercado y, por supuesto, todas las estupideces que seguramente terminarían pasando bajo el mismo techo. No sé cuáles de esas ideas se harán realidad, pero sí espero que nunca nos falten las ganas de seguir haciendo planes, salir a tomar un café, conocer lugares y crear nuevas anécdotas.</p>
+      <p>Y hablando de planes, tenemos un tatuaje pendiente que viene con todo incluido, JAJAJA. Pero también quiero que este nuevo año venga acompañado de una promesa de mi parte: ser un mejor amigo para ti, estar más presente, acompañarte en las cosas que te emocionan y no dejar que tengas que vivir sola aquellas experiencias en las que te gustaría tenerme a tu lado. Quiero que sepas que puedes seguir invitándome a tus aventuras, que voy a procurar hacerme presente y que también quiero ser alguien con quien puedas contar en tus buenos y malos momentos.</p>
+      <p>No sé qué nos depare la vida, cuántas cosas cambien o qué nuevas experiencias nos esperan, pero sí espero que podamos seguir coincidiendo, creciendo y compartiendo muchos momentos más. Que nunca perdamos esa confianza para contarnos nuestras cosas, esa libertad de ser nosotros mismos y esa capacidad de convertir cualquier plan sencillo en una anécdota para recordar.</p>
+      <p>Gracias por tu amistad, por tu paciencia, por las risas, por las oportunidades y por cada momento que me has permitido compartir contigo. Gracias por haber formado parte de tantos capítulos de mi vida y por dejarme formar parte de los tuyos.</p>
+      <p><strong>Te deseo una feliz Navidad y un año nuevo maravilloso. Que la vida te sorprenda con cosas bonitas, que tus sueños encuentren su camino y que nunca te falten razones para sentirte feliz y orgullosa de ti misma.</strong></p>
+      <p>Te amo muchísimo y espero que todavía nos queden muchísimas historias por escribir. ❤️</p>
+      <p class="firma">Con todo mi amor,<br>Alejandro</p>
+    </div>
+  </section>
+
+  <div id="lightbox" class="lightbox oculta">
+    <span id="lightbox-cerrar" class="lightbox-cerrar">&times;</span>
+    <img id="lightbox-img" src="" alt="Foto ampliada">
+    <div id="lightbox-texto" class="lightbox-texto"></div>
+  </div>
+
+  <footer>
+    <p>Hecho con todo mi amor para ti • Navidad 2026</p>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
